@@ -7,9 +7,10 @@ mod day4;
 mod day5;
 mod day6;
 mod day8;
+mod day11;
 
 
-use crate::day8::part2::solve;
+use crate::day11::part2::solve;
 
 fn main() -> io::Result<()> {
     solve();
